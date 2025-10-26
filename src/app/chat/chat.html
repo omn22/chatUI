@@ -1,0 +1,30 @@
+<div class="chat-wrap">
+  <h3>Chat with {{ peerName }}</h3>
+      <div>
+      <button class="logout-btn" routerLink="/users"><==back to list</button>
+    </div>
+
+  <!-- أضفنا #messagesContainer + style للسكرول -->
+  <div #messagesContainer class="msgs" style="overflow-y: auto; max-height: 400px;">
+    <div *ngFor="let m of messages" class="msg" [class.me]="m.senderId === me?.id">
+      <div class="meta">
+        <span class="who">
+          {{ m.senderId === me?.id ? 'You' : (peerName || 'Peer') }}
+        </span>
+        <span class="time">{{ m.sentAt | date:'shortTime' }}</span>
+      </div>
+      <div class="text">{{ m.message }}</div>
+    </div>
+  </div>
+
+  <form (ngSubmit)="send()" class="send-form">
+    <input 
+      name="text"
+      [(ngModel)]="text"
+      placeholder="Type a message…" 
+      autocomplete="off" 
+      required 
+    />
+    <button type="submit">Send</button>
+  </form>
+</div>

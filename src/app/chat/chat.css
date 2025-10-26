@@ -1,0 +1,31 @@
+.chat-wrap { max-width:700px; margin:90px auto; }
+.msgs { min-height:300px; border:1px solid #d5bbbb; padding:12px; overflow:auto; background:#fafafa; }
+.msg { margin:8px 0; max-width:80%; }
+.msg.me { margin-left:auto; background:#dff7e2; border-radius:8px; padding:8px; }
+.msg:not(.me) { background:#d6c1c1; border-radius:8px; padding:8px; }
+.meta { font-size:11px; color:#666; display:flex; justify-content:space-between; margin-bottom:6px; }
+.send-form { display:flex; gap:8px; margin-top:10px; }
+.send-form input { flex:1; padding:8px; border-radius:6px; border:1px solid #ddd; }
+.send-form button { padding:8px 14px; border-radius:6px; background:#007bff; color:#fff; border:none; }
+.logout-btn {
+  background: #35dc5c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(220, 53, 69, 0.2);
+}
+
+.logout-btn:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+.logout-btn:active {
+  transform: translateY(0);
+}
